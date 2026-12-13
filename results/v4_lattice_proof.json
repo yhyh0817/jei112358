@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "unit": {
+    "tables": 144,
+    "cases": 1794,
+    "checked_vectors": 7066
+  },
+  "excluded": 3,
+  "slots": 2,
+  "proofs": [
+    {
+      "task": 62,
+      "drop": [
+        126,
+        135
+      ],
+      "add": 170,
+      "base": [
+        101363,
+        457,
+        0,
+        21,
+        5,
+        155,
+        0,
+        399
+      ],
+      "area": 468,
+      "overlap": 458,
+      "outerL": 5237241679,
+      "outerU": 5241562552,
+      "outside_tables": 66,
+      "inside_tables": 597,
+      "all_tables": 39402,
+      "unique_scores": 1722,
+      "relaxed_hits": 0,
+      "below": "11823221/2336383500",
+      "above": "12580967/2336383500",
+      "lower_slack": 176762094,
+      "upper_slack": -143241355,
+      "below_cells": [
+        6,
+        0,
+        0,
+        4,
+        5,
+        136,
+        0,
+        317
+      ],
+      "above_cells": [
+        0,
+        0,
+        0,
+        10,
+        4,
+        139,
+        0,
+        315
+      ],
+      "excluded": true
+    },
+    {
+      "task": 79,
+      "drop": [
+        71,
+        95
+      ],
+      "add": 222,
+      "base": [
+        101738,
+        173,
+        0,
+        0,
+        430,
+        59,
+        0,
+        0
+      ],
+      "area": 180,
+      "overlap": 180,
+      "outerL": -26011762396,
+      "outerU": -25280486513,
+      "outside_tables": 1,
+      "inside_tables": 60,
+      "all_tables": 60,
+      "unique_scores": 60,
+      "relaxed_hits": 0,
+      "below": "-20/721",
+      "above": "-33/1442",
+      "lower_slack": 1727488643,
+      "upper_slack": -2395604404,
+      "below_cells": [
+        0,
+        0,
+        0,
+        0,
+        152,
+        28,
+        0,
+        0
+      ],
+      "above_cells": [
+        0,
+        0,
+        0,
+        0,
+        151,
+        29,
+        0,
+        0
+      ],
+      "excluded": true
+    },
+    {
+      "task": 79,
+      "drop": [
+        71,
+        185
+      ],
+      "add": 222,
+      "base": [
+        101738,
+        173,
+        0,
+        0,
+        430,
+        59,
+        0,
+        0
+      ],
+      "area": 180,
+      "overlap": 180,
+      "outerL": -26011762396,
+      "outerU": -25162603343,
+      "outside_tables": 1,
+      "inside_tables": 60,
+      "all_tables": 60,
+      "unique_scores": 60,
+      "relaxed_hits": 0,
+      "below": "-20/721",
+      "above": "-33/1442",
+      "lower_slack": 1727488643,
+      "upper_slack": -2277721234,
+      "below_cells": [
+        0,
+        0,
+        0,
+        0,
+        152,
+        28,
+        0,
+        0
+      ],
+      "above_cells": [
+        0,
+        0,
+        0,
+        0,
+        151,
+        29,
+        0,
+        0
+      ],
+      "excluded": true
+    }
+  ],
+  "distinct_tables": 39462,
+  "table_triple_pairs": 39522
+}

@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-13T11:26:42.685586+08:00",
+  "passed": true,
+  "seconds": 3.729388900101185,
+  "summary": [
+    {
+      "kind": "integer",
+      "group": "all",
+      "tables": 720,
+      "triples": 11642,
+      "slot_values": 53045,
+      "mask_rows": 0,
+      "kept": 1048,
+      "interior": 59,
+      "grid_only": 0,
+      "singleton": 232,
+      "empty": 10594,
+      "subset_switch_value_checks": 185071665
+    },
+    {
+      "kind": "integer",
+      "group": "certified",
+      "tables": 155,
+      "triples": 2630,
+      "slot_values": 10792,
+      "mask_rows": 0,
+      "kept": 912,
+      "interior": 0,
+      "grid_only": 0,
+      "singleton": 157,
+      "empty": 1718,
+      "subset_switch_value_checks": 29101089
+    },
+    {
+      "kind": "integer",
+      "group": "stress",
+      "tables": 565,
+      "triples": 9012,
+      "slot_values": 42253,
+      "mask_rows": 0,
+      "kept": 136,
+      "interior": 59,
+      "grid_only": 0,
+      "singleton": 75,
+      "empty": 8876,
+      "subset_switch_value_checks": 155970576
+    },
+    {
+      "kind": "pixel",
+      "group": "all",
+      "tables": 720,
+      "triples": 5964,
+      "slot_values": 26627,
+      "mask_rows": 29768,
+      "kept": 204,
+      "interior": 37,
+      "grid_only": 25,
+      "singleton": 19,
+      "empty": 5735,
+      "subset_switch_value_checks": 12988779
+    },
+    {
+      "kind": "pixel",
+      "group": "certified",
+      "tables": 39,
+      "triples": 350,
+      "slot_values": 1639,
+      "mask_rows": 1712,
+      "kept": 81,
+      "interior": 0,
+      "grid_only": 0,
+      "singleton": 19,
+      "empty": 269,
+      "subset_switch_value_checks": 767538
+    },
+    {
+      "kind": "pixel",
+      "group": "stress",
+      "tables": 681,
+      "triples": 5614,
+      "slot_values": 24988,
+      "mask_rows": 28056,
+      "kept": 123,
+      "interior": 37,
+      "grid_only": 25,
+      "singleton": 0,
+      "empty": 5466,
+      "subset_switch_value_checks": 12221241
+    }
+  ]
+}

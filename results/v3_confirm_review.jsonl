@@ -1,0 +1,108 @@
+{"task": 0, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 2, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 1, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 3, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 4, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 5, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 6, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 7, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 8, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 9, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 11, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 10, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 12, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 13, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 14, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 15, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 16, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 17, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 18, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 19, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 20, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 21, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 22, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 23, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 24, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 25, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 26, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 29, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 28, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 27, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 32, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 30, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 33, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 35, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 36, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 31, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 38, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 34, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 37, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 41, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 39, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 43, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 44, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 45, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 46, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 47, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 48, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 42, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 49, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 50, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 51, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 53, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 54, "status": "flip"}
+{"task": 55, "status": "flip"}
+{"task": 56, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 57, "status": "flip"}
+{"task": 58, "status": "flip"}
+{"task": 52, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 60, "status": "flip"}
+{"task": 61, "status": "flip"}
+{"task": 62, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 63, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 64, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 65, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 66, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 59, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 68, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 40, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 69, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 70, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 72, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 73, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 67, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 74, "status": "stable", "fixed": "primary", "joint": "primary"}
+{"task": 75, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 76, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 77, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 79, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 80, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 81, "status": "flip"}
+{"task": 82, "status": "flip"}
+{"task": 83, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 84, "status": "flip"}
+{"task": 85, "status": "flip"}
+{"task": 71, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 87, "status": "flip"}
+{"task": 88, "status": "flip"}
+{"task": 89, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 86, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 91, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 92, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 78, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 94, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 93, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 90, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 95, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 96, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 99, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 100, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 101, "status": "stable", "fixed": "propagation", "joint": "primary"}
+{"task": 102, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 97, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 103, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 104, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 106, "status": "stable", "fixed": "propagation", "joint": "propagation"}
+{"task": 105, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 107, "status": "stable", "fixed": "propagation", "joint": "repeat_integer"}
+{"task": 98, "status": "stable", "fixed": "repeat_integer", "joint": "repeat_integer"}

@@ -1,0 +1,28 @@
+# Local environments and build output
+.venv/
+__pycache__/
+*.py[cod]
+/build/
+/plots*/
+/figures/
+*.dll
+*.so
+*.pdb
+*.lib
+*.exe
+*.o
+# Keep research inputs, local archives and model artifacts outside Git
+*.npz
+*.npy
+*.pt
+*.pth
+*.parquet
+*.zip
+*.tar*
+*.env
+.env.*
+/data/
+/cache/
+/packets/
+/ARCHIVE/
+/seg-audit*/

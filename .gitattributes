@@ -1,0 +1,4 @@
+# Retain the exact bytes used by the frozen result index on every platform.
+* -text
+*.png binary
+*.pdf binary

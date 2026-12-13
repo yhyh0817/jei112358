@@ -1,0 +1,174 @@
+{
+  "v4_ablation_cases.csv": [
+    "seg-audit-v4/results/ablation_cases.csv",
+    "bb5b0bf96a7c136917657267dca909ac98d66b4f927cb3f2091fca9f89b4b634"
+  ],
+  "v4_ablation_summary.csv": [
+    "seg-audit-v4/results/ablation_summary.csv",
+    "a4178035ca60a95de16b962c1cb2b47cf15fb2e67abacc78b3541d997757d309"
+  ],
+  "v4_full_policy_levels.csv": [
+    "seg-audit-v4/results/full_policy_levels.csv",
+    "cedc67c6e68470865fc6613b077fd8eae572ad8b5769a581200d978e43867850"
+  ],
+  "v4_full_policy_effects.csv": [
+    "seg-audit-v4/results/full_policy_effects.csv",
+    "c5dcd8847ba8ad077d58982936e3cc9346d84611d7c342c96f35a86115f8bbf8"
+  ],
+  "v4_full_policy_pairs.csv": [
+    "seg-audit-v4/results/full_policy_pairs.csv",
+    "b68e9dca977b9e0467d3ccb22b78c5990b3e86ec341965d6c91f9f5ff41d78bd"
+  ],
+  "v4_final_candidate_cases.csv": [
+    "seg-audit-v4/results/final_candidate_cases.csv",
+    "1f1defea92878565eef85c56926026abd2d9eafe576ca9ec44ce27f6871c5a94"
+  ],
+  "v4_full_witness_check.csv": [
+    "seg-audit-v4/results/full_witness_check.csv",
+    "dc111a39bac58d90f0b56d3cb8d0f5c06f9c1f351b97e9bc9c9ba7550e1a73f6"
+  ],
+  "v4_timing_summary.csv": [
+    "seg-audit-v4/results/timing_summary.csv",
+    "4195c50562dbae589fe6759c715f83ac76b0e60c539bd1a3003e60950cee1854"
+  ],
+  "v4_timing_paired.csv": [
+    "seg-audit-v4/results/timing_paired.csv",
+    "6c4383260d8b71f300e076e0c4946f3e4eabc0561fce62f4e02bacc6c4827e9a"
+  ],
+  "v4_timing_rounds.csv": [
+    "seg-audit-v4/results/timing_rounds.csv",
+    "3191c51b35e2e27bc0e6ad1a6fc741ea1110b4ce3f9fb5edcf6617c77489c517"
+  ],
+  "v4_pixel_pilot.json": [
+    "seg-audit-v4/results/pixel_pilot.json",
+    "9aafcf4e29c346997bb93d6f8b4fa4c1e54d26318495d493fcba3c3455dbb460"
+  ],
+  "v4_pixel4x5_pilot.json": [
+    "seg-audit-v4/results/pixel4x5_pilot.json",
+    "4ea84649e7ba124334918a2299a02d64971d723475426045b7b76f1acf52d51f"
+  ],
+  "v4_pixel4x5_full.json": [
+    "seg-audit-v4/results/pixel4x5_full.json",
+    "81452233c8169898c903f4ec2d7596e6081c4b36544b7d90dac84ad9915be789"
+  ],
+  "v4_pixel_full.json": [
+    "seg-audit-v4/results/pixel_full.json",
+    "8ef6df54537b67a91d7e185533643aad814e3ac57925ae768acc4d669a60b343"
+  ],
+  "v4_full_exhaustive.json": [
+    "seg-audit-v4/results/full_exhaustive.json",
+    "53e1aede7ce7b90ed49d022289e0f4bb43612bb2db7acfe4c791db93c18beca1"
+  ],
+  "v4_pixel_masks.csv": [
+    "seg-audit-v4/results/pixel_masks.csv",
+    "8b4fe5572dc9a48fec419ab5ca07ffcf38d399e4367c3d3790947e8dcca6f40d"
+  ],
+  "v4_pixel4x5_masks.csv": [
+    "seg-audit-v4/results/pixel4x5_masks.csv",
+    "6010989a78cd44417204665a10e14e16e8dbd5f9151e140d5aeb69ecdeeb674d"
+  ],
+  "v4_full_inventory.json": [
+    "seg-audit-v4/results/full_inventory.json",
+    "e81802e4503b8680e87d0bceaef1560ac66834a1bbe0fda685e50a0e54520b23"
+  ],
+  "v4_lattice_proof.json": [
+    "seg-audit-v4/results/lattice_proof.json",
+    "02fed978bd9c8543c11b8621e134823d8f89da975191bd49530da350305036b7"
+  ],
+  "v4_ablation_check.json": [
+    "seg-audit-v4/results/ablation_check.json",
+    "a20f0a8a215161954b401bafd7df59b0ee5a38f394a683e463642b126c8909f9"
+  ],
+  "v3_confirm_cases.csv": [
+    "seg-audit-v3/results/confirm_cases.csv",
+    "1855405d67ec193aa3b1340c03c82fe1bd3fbe266ffd809578464eceadb4b089"
+  ],
+  "v3_confirm_summary.csv": [
+    "seg-audit-v3/results/confirm_summary.csv",
+    "2a800f2fcfeaabf182cba9e6c198cf8e80ecbca958d2c2e7e1db70cb18428193"
+  ],
+  "v3_confirm_models.csv": [
+    "seg-audit-v3/results/confirm_models.csv",
+    "ce6f08d6f6d869d9205777a06c07cac92f90a55f458a40eb403b06537951b15f"
+  ],
+  "v3_confirm_spatial_summary.csv": [
+    "seg-audit-v3/results/confirm_spatial_summary.csv",
+    "d7711b2a70b744a6e2ce53bc3a60cfbf22beaa6bd2cdabf15d012bcbd2120ac1"
+  ],
+  "v3_external_sensitivity.csv": [
+    "seg-audit-v3/results/external_sensitivity.csv",
+    "f2c017310ca9748ac3357ad05d7cb768c094cbb442465214a74be6d9abaabb62"
+  ],
+  "v3_external_model_sensitivity.csv": [
+    "seg-audit-v3/results/external_model_sensitivity.csv",
+    "28e29e356f667c09001cea54d04ad95e63bf0c6c238e17e2960a3067ff3cc800"
+  ],
+  "v3_geometry_limits.json": [
+    "seg-audit-v3/results/geometry_limits.json",
+    "71eef2754897ffe485fcdcd47527fbf2605d65fa43a6c0fc2c2ce7fe87363b5e"
+  ],
+  "v3_shape_summary.csv": [
+    "seg-audit-v3/results/shape_summary.csv",
+    "8605be8ee475f329c91500b051da61e8e9c005e5b2e7eaececada8616d704c05"
+  ],
+  "v3_timing_summary.csv": [
+    "seg-audit-v3/results/timing_summary.csv",
+    "c62b9687effa890b83ab71125ad414b86d6251d22c19f5a7aa95702bf54c2edb"
+  ],
+  "v2_local_decisions.csv": [
+    "seg-audit-v2/results/local_decisions.csv",
+    "9e035e51113e5c88c0d3e3f0963b00104e8147721c8f7dbc3fbaca16f35603be"
+  ],
+  "v2_paired_selection.csv": [
+    "seg-audit-v2/results/paired_selection.csv",
+    "1f49a2c343eac4c1afb81ea3f66e0704a5212625db4b78b65a6f82459b83e4e7"
+  ],
+  "v2_joint_extended_organizer.csv": [
+    "seg-audit-v2/results/joint_extended_organizer.csv",
+    "d859b578167c7543e17c0659f941a5ac7bd8d8ee5762db2b7d5941617b1c2937"
+  ],
+  "v3_timing_paired.csv": [
+    "seg-audit-v3/results/timing_paired.csv",
+    "8e51d415de0c2b2e710a5dc0a776177c011fa72b55450a692e03a5b94b6140bb"
+  ],
+  "v3_timing_independent.json": [
+    "seg-audit-v3/results/timing_independent.json",
+    "9a0a01de9786db77365ec1f01129bde5bde99b9f0f0025ea2abee89d1741528a"
+  ],
+  "v2_grid_full_results.csv": [
+    "seg-audit-v2/results/grid_full_results.csv",
+    "bbbf00203fceb155d3d7363a11e80503a261ce485c3372e717ee6ade16332f45"
+  ],
+  "v4_direct_spots.csv": [
+    "seg-audit-v4/results/direct_spots.csv",
+    "fb29f2c27840ade1c93195fa58f93695377ad6dc0d7f770fdca22a38afa00ea1"
+  ],
+  "v4_pixel4x5_world_counts.csv": [
+    "seg-audit-v4/results/pixel4x5_world_counts.csv",
+    "85a41b71f327fa1e83791c8035ce114bec7bc4f92f9c56162f17733e4f2476f5"
+  ],
+  "v4_pixel_world_counts.csv": [
+    "seg-audit-v4/results/pixel_world_counts.csv",
+    "a1720eb1fb0e47b51cc3c6586a8841525acaa30554c0a51de887dd4ac883954f"
+  ],
+  "v3_camera_models.csv": [
+    "seg-audit-v3/results/camera_models.csv",
+    "889bdfd282c18b300a0e7fb16deaff2b1736e5792389484186f18c7d809cc126"
+  ],
+  "v3_confirm_review.jsonl": [
+    "seg-audit-v3/results/confirm_review.jsonl",
+    "6442bcd0ab961e432282ed8bf3cfadca503b3e31e9947b64b05c885fc5758647"
+  ],
+  "v3_confirm_predictions.json": [
+    "seg-audit-v3/results/confirm_predictions.json",
+    "a6eea8af29fb05f706be667d292c7be3ceaa01baee659ae06a46f47be08dd921"
+  ],
+  "v3_environment.json": [
+    "seg-audit-v3/results/environment.json",
+    "2dbfde2dfc1d41b9437461f335768cad9fed28848f4a67f5eb3e7e3cf2994c2e"
+  ],
+  "v3_confirm_input.json": [
+    "seg-audit-v3/results/confirm_input.json",
+    "15ecf1d3a1c4a8001846616ad62c1169efd6bbf4538c7e0db904d82f3238c93e"
+  ]
+}

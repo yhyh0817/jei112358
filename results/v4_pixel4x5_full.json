@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-13T11:50:37.687843+08:00",
+  "passed": true,
+  "mask_pixels": 20,
+  "worlds": 8575,
+  "score_domains": [
+    5,
+    5,
+    7,
+    7,
+    7,
+    1
+  ],
+  "masks_per_row": 1140,
+  "legal": 20,
+  "disclosures": 64,
+  "public_states": 36864,
+  "certified": 17078,
+  "compared": 10535,
+  "ambiguous": 150,
+  "local_misses": 2150,
+  "any_shorter": 8971,
+  "local": 6821,
+  "endpoints": 6781,
+  "only_interior": 40,
+  "triples": 109753,
+  "values": 270743,
+  "accepted": 44558
+}

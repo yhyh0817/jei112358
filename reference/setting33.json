@@ -1,0 +1,16 @@
+{
+  "setting": 33,
+  "dropped": [
+    41,
+    63
+  ],
+  "inserted": 66,
+  "compatible_release_size": 156,
+  "checks": 151,
+  "scale": 1000000000000,
+  "lower_inclusive": 1577033115,
+  "upper_inclusive": 2685811048,
+  "geometric_loss": "510743350/252629072993",
+  "minimum_loss_approx": -0.006759284452508949,
+  "maximum_loss_approx": 0.02661629372530551
+}

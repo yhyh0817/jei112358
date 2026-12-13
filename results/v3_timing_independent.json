@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "groups": {
+    "transfer_hit": 68,
+    "original_exhausted": 43,
+    "original_hit": 56,
+    "transfer_exhausted": 36
+  },
+  "files": 744,
+  "unique": 124,
+  "identical_per_problem": true,
+  "source": "71aff8a6ef25e303b9dc4192a0a75a6e77faddf61b8d7e7b83273a4a2a83863e"
+}

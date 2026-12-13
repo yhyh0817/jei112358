@@ -1,0 +1,4 @@
+# Offline replay dependencies. For Python 3.11 the original numerical stack used NumPy 2.2.6.
+# The 3.14 replay used NumPy 2.5.1 and Matplotlib 3.11.1.
+numpy>=2.2
+matplotlib>=3.9
