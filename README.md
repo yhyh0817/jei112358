@@ -106,3 +106,9 @@ The program `original/seg-audit/tests/public_geometry.py` computes the extreme s
 [DATA.md](DATA.md) gives inputs, version identifiers, splits, data processing, the execution sequence and reproduction limits. `original/` contains source snapshots for scrutiny. Historical orchestrators expect their original paths, ancillary files, protocol hashes and run windows. They should not be executed on a frozen archive. The portable commands above use the selected numerical files directly. The package provides a replay of computations and source material for the study. It does not supply a one-command retraining or timing environment. Recreating the actual organizer optimum requires the corresponding original input data and reconstructed predictions.
 
 OpenAI Codex assisted with algorithm development, software, experiment execution, validation, writing and figure scripts. See the manuscript and Supplementary Note S2 for the role of automation. The original providers specify the terms for use of their datasets. Dataset attribution and links are listed in [DATA.md](DATA.md).
+
+## License
+
+The original Python and C code in `original/` and `scripts/` is available under the [MIT License](LICENSE). If you redistribute the software, retain the copyright and permission notices.
+
+The [data guide](DATA.md) lists the source datasets and their providers. Third-party datasets, annotations, and software dependencies retain their own terms. The MIT License applies to the software and its documentation and does not grant rights to the source data, research outputs, or manuscript.
