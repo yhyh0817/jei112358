@@ -170,5 +170,13 @@
   "v3_confirm_input.json": [
     "seg-audit-v3/results/confirm_input.json",
     "15ecf1d3a1c4a8001846616ad62c1169efd6bbf4538c7e0db904d82f3238c93e"
+  ],
+  "chaksu_expert_geometry.json": [
+    "supplemental/chaksu_expert_geometry.json",
+    "3675de879da224540bd9aee1997e723bd96fb2dac16e184a5b75ed889411b48d"
+  ],
+  "chaksu_fixed_audit.json": [
+    "supplemental/chaksu_fixed_audit.json",
+    "9e75fcc343b80aad95e9e9c32d134d31716f39f14638475901a2b0c46171497c"
   ]
 }

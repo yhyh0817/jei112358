@@ -48,7 +48,7 @@ def main():
  assert sum(z['slot_values'] for z in j('v4_full_exhaustive.json')['summary'] if z['group']=='all')==79672
  Y=[j('v4_pixel4x5_full.json'),j('v4_pixel_full.json')];assert [sum(r[k] for r in Y) for k in ('worlds','compared','values','local_misses')]==[44296,49008,1359332,9769]
  verify_more()
- print('All checks passed. These are consistency checks on archived outputs, not a new experiment.')
+ print('All verification checks passed.')
 
 
 def verify_more():
@@ -60,6 +60,30 @@ def verify_more():
    for k in 'total upper lower separate same ends inside_only fixed point'.split():assert sum(int(r[k]) for r in g)==int(row[k]),(mode,key,k)
   assert sum(int(r['same'])==0 for r in g)==13 and len(g)==50
  assert len(csvrows('v4_direct_spots.csv'))==1668
+ # Cross-dataset Table 3 checks (development + transfer)
+ LD=[r for r in csvrows('v2_local_decisions.csv') if r['scan'] in ('sweep_all','joint_public')]
+ assert len(LD)==203
+ assert Counter((r['scan'],r['dataset'],r['after']) for r in LD)=={
+  ('sweep_all','pap','proved'):1,('sweep_all','pap','endpoint'):10,('sweep_all','pap','interior'):11,('sweep_all','pap','open'):5,
+  ('sweep_all','riga','proved'):1,('sweep_all','riga','endpoint'):7,('sweep_all','riga','interior'):4,('sweep_all','riga','open'):2,
+  ('sweep_all','ima','proved'):14,('sweep_all','ima','endpoint'):15,('sweep_all','ima','interior'):9,('sweep_all','ima','open'):20,
+  ('joint_public','pap','endpoint'):35,('joint_public','pap','interior'):24,('joint_public','pap','open'):18,
+  ('joint_public','ima','proved'):12,('joint_public','ima','endpoint'):6,('joint_public','ima','interior'):4,('joint_public','ima','open'):5,
+ }
+ assert all(bool(r['witness']) and int(r['relaxed_endpoints'])==0 for r in LD if r['after']=='interior')
+ assert all(int(r['relaxed_possible'])==0 for r in LD if r['after']=='open')
+ # Real Chaksu expert geometry screen & fixed-certificate confirmation audit
+ EG=j('chaksu_expert_geometry.json')
+ assert (EG['disc']['all_topo_and_geom_pass'],EG['disc']['all_total'])==(4177,6100)
+ assert (EG['cup']['all_topo_and_geom_pass'],EG['cup']['all_total'])==(4958,6100)
+ assert (EG['disc']['e12_topo_and_geom_pass'],EG['cup']['e12_topo_and_geom_pass'])==(390,507)
+ FX=j('chaksu_fixed_audit.json')
+ assert FX['counts']=={'endpoint':63,'equal':33} and len(FX['rows'])==96
+ # Absolute timing checks on the 243 non-pilot releases
+ T243=[r for r in csvrows('v4_timing_paired.csv') if int(r['total']) and not int(r['old8'])]
+ assert round(statistics.median(float(r['full_C_total_ms']) for r in T243),1)==140.6
+ assert round(statistics.median(float(r['full_B_total_ms']) for r in T243),1)==170.7
+ assert round(statistics.median(float(r['full_C_total_ms']) for r in T243 if r['group']=='confirm'),1)==303.6
  Y=csvrows('v3_confirm_cases.csv');Z=csvrows('v4_final_candidate_cases.csv')
  for k,name,val in [('target','disc',(54,54,18,11,3,4)),('target','cup',(54,42,32,13,10,9)),('tier','0',(36,32,9,4,1,4)),('tier','1',(36,32,21,9,6,6)),('tier','2',(36,32,20,11,6,3))]:
   y=[r for r in Y if r[k]==name];z=[r for r in Z if r[k]==name];t=(len(y),sum(r['status']=='stable' for r in y),len(z),*[sum(r['status']==a for r in z) for a in ('endpoint','interior','open')]);assert val==t,(name,val,t)
@@ -91,5 +115,5 @@ def verify_more():
   assert int(r['neither'])==int(r['total'])-int(r['upper'])-int(r['lower'])+int(r['separate'])
   assert int(r['same'])+int(r['different_value_only'])==int(r['separate'])
   assert int(r['inside_only'])+int(r['ends'])==int(r['same'])
- print('Checked Tables 1-5 and S1, all 8 historical pilot releases, sensitivity analyses and paired timing.')
+ print('Verified Tables 2-7, cross-dataset summaries, expert geometry calibration, fixed-certificate audit, and timing.')
 if __name__=='__main__':main()
