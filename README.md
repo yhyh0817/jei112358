@@ -1,6 +1,6 @@
-# Auditing minimum disclosure in two-annotator image segmentation benchmarks
+# Auditing ranking stability and minimum annotation disclosure in two-annotator image segmentation benchmarks
 
-Code, archived numerical outputs, and verification scripts accompanying the manuscript *Auditing minimum disclosure in two-annotator image segmentation benchmarks*.
+Code, archived numerical outputs, and verification scripts accompanying the manuscript *Auditing ranking stability and minimum annotation disclosure in two-annotator image segmentation benchmarks*.
 
 Under shared per-image reference masks and fixed annotator quotas, disclosing a subset of alternative annotations can certify the minimum check count $K$ required to protect a model ranking while still leaving the minimality of the disclosure size $J$ unidentifiable. In the six-image pixel counterexample below, $K=3$ remains constant across every attainable saving on the hidden row, yet $J$ drops from 4 to 3 uniquely at the interior value $r_5=6$:
 
@@ -26,11 +26,11 @@ python -B scripts/figures.py --out plots
 
 | Script | Requirements | Reproduces |
 | --- | --- | --- |
-| `scripts/verify_results.py` | Standard library | SHA-256 checks for all 45 archived result files in `results/index.json`, Tables 2–7, expert geometry pass rates, fixed-certificate confirmation audit, and runtime statistics |
+| `scripts/verify_results.py` | Standard library | SHA-256 checks for all 45 archived result files in `results/index.json`, main Tables 1–2, Online Resource 1 Tables S1–S8, expert geometry pass rates, fixed-certificate confirmation audit, and runtime statistics |
 | `scripts/demo.py` | Standard library | Six-image pixel counterexample (Fig. 1, Sec. 2.3): $K=3$ throughout, $J=3$ uniquely at $r_5=6$ |
-| `scripts/check_setting33.py` | Standard library | Worked fundus example in Fig. 2(c) and Sec. 5.1 ($K=151$, original $J=157$, compatible release size 156) |
-| `scripts/finite_domains.py` | NumPy | Exact brute-force enumeration of the $4\times 5$ and $5\times 6$ grids (Table 7: 49,008 comparable states, 9,769 local misses) |
-| `scripts/figures.py` | NumPy, Matplotlib | Vector PDFs and 450 dpi PNGs for Figs. 1, 3, and 4 (pass `--zh` for Chinese labels) |
+| `scripts/check_setting33.py` | Standard library | Worked fundus example in Fig. 2(c) and Sec. 5.2 ($K=151$, original $J=157$, compatible release size 156) |
+| `scripts/finite_domains.py` | NumPy | Exact brute-force enumeration of the $4\times 5$ and $5\times 6$ grids (Sec. 5.6 / Online Resource 1 Table S6: 49,008 comparable states, 9,769 local misses) |
+| `scripts/figures.py` | NumPy, Matplotlib | Vector PDFs and 450 dpi PNGs for Figs. 1, 3, and Online Resource 1 Fig. S1 (saved as `fig4-runtime`) |
 
 ## Building the C17 batched sweep kernel
 
@@ -60,14 +60,13 @@ python -B scripts/figures.py --out plots --contours contours.npz
 
 | Manuscript item | Primary files in `results/` |
 | --- | --- |
-| Table 2 & Fig. 2 (Chákṣu confirmation) | `v3_confirm_cases.csv`, `v4_final_candidate_cases.csv`, `v3_confirm_spatial_summary.csv`, `reference/setting33.json` |
-| Table 3 (cross-dataset breakdown) | `v2_local_decisions.csv`, `v4_final_candidate_cases.csv` |
-| Table 4 (common-loss ablation) | `v4_full_inventory.json`, `v4_ablation_cases.csv`, `v4_ablation_summary.csv` |
-| Discrete lattice proofs (Sec. 5.2) | `v4_full_witness_check.csv`, `v4_lattice_proof.json` |
-| Table 5 & expert geometry screen (Sec. 5.3) | `v3_external_sensitivity.csv`, `v3_external_model_sensitivity.csv`, `v3_geometry_limits.json`, `chaksu_expert_geometry.json` |
-| Table 6, Fig. 3 & fixed audit (Sec. 5.4) | `v4_full_policy_pairs.csv`, `v2_paired_selection.csv`, `chaksu_fixed_audit.json` |
-| Table 7 & Fig. 1 (finite pixel grids) | `v4_pixel_full.json`, `v4_pixel4x5_full.json`, `v4_full_exhaustive.json` |
-| Fig. 4 & Sec. 5.6 (runtime benchmarks) | `v4_timing_paired.csv`, `v4_timing_rounds.csv`, `v4_timing_summary.csv` |
+| Table 1 & Fig. 2 (Chákṣu confirmation, Secs. 5.1–5.2) | `v3_confirm_cases.csv`, `v4_final_candidate_cases.csv`, `v3_confirm_spatial_summary.csv`, `reference/setting33.json` |
+| Table 2 (cross-dataset breakdown, Sec. 5.3) | `v2_local_decisions.csv`, `v4_final_candidate_cases.csv` |
+| Common-loss ablation & discrete lattice proofs (Sec. 5.3; Online Resource 1 Table S5) | `v4_full_inventory.json`, `v4_ablation_cases.csv`, `v4_ablation_summary.csv`, `v4_full_witness_check.csv`, `v4_lattice_proof.json` |
+| Geometric screen & sensitivity (Sec. 5.4; Online Resource 1 Tables S2–S3) | `v3_external_sensitivity.csv`, `v3_external_model_sensitivity.csv`, `v3_geometry_limits.json`, `chaksu_expert_geometry.json` |
+| Policy trade-offs & fixed audit (Sec. 5.5, Fig. 3; Online Resource 1 Table S4) | `v4_full_policy_pairs.csv`, `v2_paired_selection.csv`, `chaksu_fixed_audit.json` |
+| Finite pixel grids (Sec. 5.6, Fig. 1; Online Resource 1 Table S6) | `v4_pixel_full.json`, `v4_pixel4x5_full.json`, `v4_full_exhaustive.json` |
+| Runtime benchmarks (Sec. 5.6; Online Resource 1 Table S7 & Fig. S1) | `v4_timing_paired.csv`, `v4_timing_rounds.csv`, `v4_timing_summary.csv` |
 
 ## Code organization and conventions
 

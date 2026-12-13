@@ -60,7 +60,7 @@ def verify_more():
    for k in 'total upper lower separate same ends inside_only fixed point'.split():assert sum(int(r[k]) for r in g)==int(row[k]),(mode,key,k)
   assert sum(int(r['same'])==0 for r in g)==13 and len(g)==50
  assert len(csvrows('v4_direct_spots.csv'))==1668
- # Cross-dataset Table 3 checks (development + transfer)
+ # Cross-dataset Table 2 checks (development + transfer)
  LD=[r for r in csvrows('v2_local_decisions.csv') if r['scan'] in ('sweep_all','joint_public')]
  assert len(LD)==203
  assert Counter((r['scan'],r['dataset'],r['after']) for r in LD)=={
@@ -115,5 +115,5 @@ def verify_more():
   assert int(r['neither'])==int(r['total'])-int(r['upper'])-int(r['lower'])+int(r['separate'])
   assert int(r['same'])+int(r['different_value_only'])==int(r['separate'])
   assert int(r['inside_only'])+int(r['ends'])==int(r['same'])
- print('Verified Tables 2-7, cross-dataset summaries, expert geometry calibration, fixed-certificate audit, and timing.')
+ print('Verified Tables 1-2, Online Resource 1 Tables S1-S8, expert geometry, fixed-certificate audit, and timing.')
 if __name__=='__main__':main()

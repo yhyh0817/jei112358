@@ -1,4 +1,4 @@
-"""Reconstruct Table 5 directly from finite pixel grids. NumPy, no DLL or private files."""
+"""Reconstruct finite pixel-grid local-coverage counts (Online Resource 1, Table S6). NumPy, no DLL or private files."""
 import csv,json,itertools as it,math
 from collections import Counter
 from pathlib import Path
